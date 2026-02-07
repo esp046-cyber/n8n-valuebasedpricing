@@ -1,0 +1,2351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>n8n Value Pricing & Retainers 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #1a1a1a;
+            line-height: 1.6;
+            padding: 1%;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #EA4C89 0%, #8F44FD 100%);
+            color: white;
+            padding: 20px 1%;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .subtitle {
+            font-size: 0.85rem;
+            opacity: 0.95;
+            font-weight: 400;
+        }
+
+        nav {
+            background: #2d3748;
+            padding: 8px 1%;
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        nav button {
+            background: #4a5568;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: all 0.3s;
+            flex-shrink: 0;
+        }
+
+        nav button:hover, nav button.active {
+            background: #EA4C89;
+            transform: translateY(-2px);
+        }
+
+        .content {
+            padding: 1%;
+        }
+
+        .section {
+            display: none;
+            animation: fadeIn 0.4s;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card {
+            background: linear-gradient(135deg, #f6f8fb 0%, #e9ecef 100%);
+            border-left: 4px solid #EA4C89;
+            padding: 16px;
+            margin: 12px 1%;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            color: #2d3748;
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .card h3 {
+            color: #4a5568;
+            font-size: 1rem;
+            margin: 14px 0 8px 0;
+        }
+
+        .icon {
+            font-size: 1.3rem;
+        }
+
+        .pricing-tier {
+            background: white;
+            border: 2px solid #8F44FD;
+            border-radius: 8px;
+            padding: 16px;
+            margin: 10px 1%;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .pricing-tier:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 16px rgba(143, 68, 253, 0.2);
+        }
+
+        .pricing-tier h3 {
+            color: #8F44FD;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #EA4C89;
+            margin: 8px 0;
+        }
+
+        .price-description {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            text-align: left;
+            margin: 12px 0 12px 20px;
+            color: #2d3748;
+        }
+
+        li {
+            margin: 6px 0;
+            font-size: 0.9rem;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px;
+            border-radius: 8px;
+            margin: 12px 1%;
+            font-weight: 600;
+            text-align: center;
+            font-size: 0.95rem;
+        }
+
+        .workflow-example {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 12px;
+            margin: 10px 1%;
+            border-radius: 6px;
+            font-size: 0.9rem;
+        }
+
+        .tip {
+            background: #d1ecf1;
+            border-left: 4px solid #0c5460;
+            padding: 12px;
+            margin: 10px 1%;
+            border-radius: 6px;
+            font-size: 0.9rem;
+        }
+
+        .tip strong {
+            color: #0c5460;
+        }
+
+        .calculator {
+            background: white;
+            padding: 16px;
+            margin: 12px 1%;
+            border-radius: 8px;
+            border: 2px solid #667eea;
+        }
+
+        .input-group {
+            margin: 12px 0;
+        }
+
+        label {
+            display: block;
+            color: #2d3748;
+            font-weight: 600;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #e2e8f0;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        button.calc-btn {
+            background: linear-gradient(135deg, #EA4C89 0%, #8F44FD 100%);
+            color: white;
+            border: none;
+            padding: 14px 24px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 12px;
+            transition: all 0.3s;
+        }
+
+        button.calc-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(234, 76, 137, 0.4);
+        }
+
+        .result {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 16px;
+            text-align: center;
+            display: none;
+        }
+
+        .result.show {
+            display: block;
+            animation: slideIn 0.4s;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .result h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .result .value {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        footer {
+            background: #2d3748;
+            color: white;
+            padding: 16px 1%;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 12px 1%;
+        }
+
+        @media (max-width: 600px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .stat-box {
+            background: white;
+            border-radius: 8px;
+            padding: 14px;
+            text-align: center;
+            border: 2px solid #e2e8f0;
+        }
+
+        .stat-box .stat-value {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #8F44FD;
+        }
+
+        .stat-box .stat-label {
+            font-size: 0.8rem;
+            color: #666;
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 n8n Value Pricing & Retainers Guide</h1>
+            <div class="subtitle">Master Automation Pricing in 2026</div>
+        </header>
+
+        <nav>
+            <button class="active" onclick="showSection('intro')">📚 Intro</button>
+            <button onclick="showSection('value')">💎 Value Pricing</button>
+            <button onclick="showSection('retainers')">📅 Retainers</button>
+            <button onclick="showSection('tiers')">💰 Pricing Tiers</button>
+            <button onclick="showSection('calculator')">🧮 Calculator</button>
+            <button onclick="showSection('hourly-calc')">💵 Hourly Rate</button>
+            <button onclick="showSection('time-calc')">⏱️ Time Est.</button>
+            <button onclick="showSection('payment-calc')">💳 Payments</button>
+            <button onclick="showSection('revenue-calc')">📊 Revenue Plan</button>
+            <button onclick="showSection('profit-calc')">🎯 Profitability</button>
+            <button onclick="showSection('tips')">💡 Tips</button>
+        </nav>
+
+        <div class="content">
+            <!-- INTRO SECTION -->
+            <div id="intro" class="section active">
+                <div class="card">
+                    <h2><span class="icon">👋</span> Welcome to n8n Pricing</h2>
+                    <p>n8n is a powerful workflow automation platform. As a service provider, pricing your n8n services correctly is crucial for sustainable business growth.</p>
+                </div>
+
+                <div class="highlight">
+                    Stop charging by the hour. Start charging for the VALUE you deliver! 🎯
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">🎯</span> Why Value-Based Pricing?</h2>
+                    <ul>
+                        <li><strong>Higher earnings:</strong> Get paid for results, not time</li>
+                        <li><strong>Client alignment:</strong> Focus on outcomes that matter</li>
+                        <li><strong>Scalability:</strong> Income not limited by hours worked</li>
+                        <li><strong>Expertise recognition:</strong> Reward your knowledge & efficiency</li>
+                    </ul>
+                </div>
+
+                <div class="grid-2">
+                    <div class="stat-box">
+                        <div class="stat-value">3-5x</div>
+                        <div class="stat-label">Typical ROI for clients</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">40%</div>
+                        <div class="stat-label">Higher margins vs hourly</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">⚙️</span> What is n8n?</h2>
+                    <p>n8n is an open-source workflow automation tool that connects apps and services. It helps businesses automate repetitive tasks, integrate systems, and streamline operations.</p>
+                    
+                    <h3>Common n8n Use Cases:</h3>
+                    <ul>
+                        <li>CRM automation (HubSpot, Salesforce sync)</li>
+                        <li>Lead generation & nurturing workflows</li>
+                        <li>Data synchronization between platforms</li>
+                        <li>Email marketing automation</li>
+                        <li>Social media management</li>
+                        <li>Invoice & payment processing</li>
+                        <li>Customer support ticketing</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- VALUE PRICING SECTION -->
+            <div id="value" class="section">
+                <div class="card">
+                    <h2><span class="icon">💎</span> Understanding Value Pricing</h2>
+                    <p>Value pricing means charging based on the economic value your automation delivers to the client, not the hours you spend building it.</p>
+                </div>
+
+                <div class="workflow-example">
+                    <strong>📊 Example:</strong> A client manually processes 100 invoices/month, taking 2 hours each. At $65/hour for their staff, that's $13,000/month in labor costs. Your n8n automation reduces this to 15 minutes of oversight. You could charge $4,000-5,500/month and they STILL save thousands!
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">🔢</span> Value Pricing Formula</h2>
+                    <h3>Step 1: Calculate Time Savings</h3>
+                    <p>Hours saved per month × Hourly rate = Monthly savings</p>
+                    
+                    <h3>Step 2: Calculate Revenue Impact</h3>
+                    <p>Additional revenue generated or costs avoided</p>
+                    
+                    <h3>Step 3: Set Your Price</h3>
+                    <p>Charge 20-40% of the monthly value delivered</p>
+                </div>
+
+                <div class="workflow-example">
+                    <strong>🎯 Real Example:</strong>
+                    <br>• Client manually enters 500 leads/week into CRM (10 hrs)
+                    <br>• Your workflow automates this completely
+                    <br>• Savings: 40 hrs/month × $50/hr = $2,000/month
+                    <br>• Your price: $600-800/month retainer
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">📈</span> Value Drivers for n8n Projects</h2>
+                    <ul>
+                        <li><strong>Time Savings:</strong> Hours saved per week/month</li>
+                        <li><strong>Error Reduction:</strong> Eliminating costly manual mistakes</li>
+                        <li><strong>Speed to Market:</strong> Faster execution of processes</li>
+                        <li><strong>Scalability:</strong> Handle more volume without hiring</li>
+                        <li><strong>Data Accuracy:</strong> Real-time, accurate data sync</li>
+                        <li><strong>Revenue Growth:</strong> More leads processed, faster sales</li>
+                    </ul>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Pro Tip:</strong> Always discuss ROI during discovery calls. Ask: "What would it mean for your business if this process took 5 minutes instead of 5 hours?" This anchors them to value, not cost.
+                </div>
+            </div>
+
+            <!-- RETAINERS SECTION -->
+            <div id="retainers" class="section">
+                <div class="card">
+                    <h2><span class="icon">📅</span> Monthly Retainers Explained</h2>
+                    <p>Retainers provide predictable recurring revenue while giving clients ongoing support and optimization for their n8n workflows.</p>
+                </div>
+
+                <div class="highlight">
+                    Monthly retainers = Stable income + Long-term client relationships 🤝
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">🎁</span> What's Included in Retainers?</h2>
+                    
+                    <h3>Basic Retainer ($800-2,500/mo)</h3>
+                    <ul>
+                        <li>Monitoring & maintenance of existing workflows</li>
+                        <li>Bug fixes and error resolution</li>
+                        <li>Monthly performance reports</li>
+                        <li>Email support (48-hour response)</li>
+                        <li>Up to 5 hours of modifications</li>
+                    </ul>
+
+                    <h3>Standard Retainer ($2,500-6,000/mo)</h3>
+                    <ul>
+                        <li>Everything in Basic</li>
+                        <li>Proactive optimization recommendations</li>
+                        <li>New workflow development (10-15 hours)</li>
+                        <li>Priority support (24-hour response)</li>
+                        <li>Monthly strategy calls</li>
+                        <li>Integration additions</li>
+                    </ul>
+
+                    <h3>Premium Retainer ($6,000-15,000+/mo)</h3>
+                    <ul>
+                        <li>Everything in Standard</li>
+                        <li>Dedicated automation strategist</li>
+                        <li>Unlimited workflow modifications</li>
+                        <li>Same-day emergency support</li>
+                        <li>Advanced analytics & reporting</li>
+                        <li>Training for client team</li>
+                        <li>API development & custom functions</li>
+                    </ul>
+                </div>
+
+                <div class="workflow-example">
+                    <strong>📊 Retainer Success Story:</strong> E-commerce client pays $3,500/month for ongoing n8n automation management. You spend ~12 hours/month maintaining and optimizing their workflows. That's $291/hour effective rate, plus you have predictable income!
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">🔄</span> Retainer Best Practices</h2>
+                    <ul>
+                        <li><strong>Define scope clearly:</strong> Set boundaries on included work</li>
+                        <li><strong>Track time:</strong> Know your profitability per client</li>
+                        <li><strong>Communicate value:</strong> Monthly reports show ROI</li>
+                        <li><strong>Annual contracts:</strong> Offer 10-15% discount for yearly commitment</li>
+                        <li><strong>Tiered pricing:</strong> Make upgrading easy and attractive</li>
+                        <li><strong>Review quarterly:</strong> Adjust pricing as value grows</li>
+                    </ul>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Pro Tip:</strong> Start with a project engagement, then transition successful clients to retainers. It's easier to maintain than to build from scratch!
+                </div>
+            </div>
+
+            <!-- PRICING TIERS SECTION -->
+            <div id="tiers" class="section">
+                <div class="card">
+                    <h2><span class="icon">💰</span> 2026 n8n Pricing Guidelines</h2>
+                    <p>These ranges reflect current market rates for n8n automation services in 2026:</p>
+                </div>
+
+                <div class="pricing-tier">
+                    <h3>🌱 Starter Projects</h3>
+                    <div class="price">$1,500 - $4,000</div>
+                    <div class="price-description">Simple 1-3 workflow setups</div>
+                    <ul>
+                        <li>Basic two-app integrations</li>
+                        <li>Simple trigger-action workflows</li>
+                        <li>Email notifications</li>
+                        <li>Data collection forms</li>
+                        <li>1-2 week delivery</li>
+                    </ul>
+                </div>
+
+                <div class="pricing-tier">
+                    <h3>🚀 Growth Projects</h3>
+                    <div class="price">$4,000 - $12,000</div>
+                    <div class="price-description">Medium complexity, 5-10 workflows</div>
+                    <ul>
+                        <li>Multi-step automation sequences</li>
+                        <li>CRM integrations with data transformation</li>
+                        <li>Conditional logic & branching</li>
+                        <li>Error handling & monitoring</li>
+                        <li>Documentation & training</li>
+                        <li>3-6 week delivery</li>
+                    </ul>
+                </div>
+
+                <div class="pricing-tier">
+                    <h3>⭐ Enterprise Projects</h3>
+                    <div class="price">$12,000 - $40,000+</div>
+                    <div class="price-description">Complex systems, 10+ workflows</div>
+                    <ul>
+                        <li>Complete automation infrastructure</li>
+                        <li>Multiple system integrations</li>
+                        <li>Custom JavaScript functions</li>
+                        <li>Advanced error handling & logging</li>
+                        <li>Team training & documentation</li>
+                        <li>Ongoing optimization included</li>
+                        <li>6-12 week delivery</li>
+                    </ul>
+                </div>
+
+                <div class="highlight">
+                    Industry-specific workflows (healthcare, finance, legal) command 30-50% premium pricing! 📈
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">📊</span> Pricing by Industry</h2>
+                    
+                    <h3>E-commerce & Retail</h3>
+                    <p><strong>Project Range:</strong> $4,500 - $20,000</p>
+                    <p>Order processing, inventory sync, customer data management, abandoned cart workflows</p>
+
+                    <h3>Marketing Agencies</h3>
+                    <p><strong>Project Range:</strong> $3,500 - $16,000</p>
+                    <p>Lead capture, client reporting, social media automation, campaign management</p>
+
+                    <h3>SaaS Companies</h3>
+                    <p><strong>Project Range:</strong> $7,500 - $45,000</p>
+                    <p>User onboarding, usage tracking, billing automation, customer success workflows</p>
+
+                    <h3>Professional Services</h3>
+                    <p><strong>Project Range:</strong> $5,500 - $28,000</p>
+                    <p>Client intake, project management, invoicing, document generation</p>
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">🎯</span> Industry Premium Multipliers</h2>
+                    <p>Apply these multipliers to base pricing for specialized industries:</p>
+                    
+                    <div class="workflow-example">
+                        <strong>Healthcare & Medical:</strong> +40-50%
+                        <br>Reason: HIPAA compliance, data security, regulatory requirements
+                    </div>
+                    
+                    <div class="workflow-example">
+                        <strong>Financial Services & FinTech:</strong> +40-60%
+                        <br>Reason: PCI compliance, audit trails, high-stakes accuracy
+                    </div>
+                    
+                    <div class="workflow-example">
+                        <strong>Legal & Law Firms:</strong> +35-45%
+                        <br>Reason: Confidentiality requirements, document precision
+                    </div>
+                    
+                    <div class="workflow-example">
+                        <strong>Government & Public Sector:</strong> +30-40%
+                        <br>Reason: Procurement complexity, security clearances, documentation
+                    </div>
+                    
+                    <div class="tip">
+                        <strong>💡 Example:</strong> A $5,000 CRM automation for retail becomes $7,000-7,500 for healthcare due to HIPAA requirements and additional security measures.
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">⚡</span> Rush & Emergency Pricing</h2>
+                    <p>Apply these premiums for accelerated delivery or urgent fixes:</p>
+                    
+                    <h3>Rush Delivery Premiums</h3>
+                    <div class="workflow-example">
+                        <strong>Standard Rush (50% faster):</strong> +25-35%
+                        <br>Example: 4-week project in 2 weeks = $6,000 becomes $7,500-8,100
+                    </div>
+                    
+                    <div class="workflow-example">
+                        <strong>Priority Rush (75% faster):</strong> +50-75%
+                        <br>Example: 4-week project in 1 week = $6,000 becomes $9,000-10,500
+                    </div>
+                    
+                    <div class="workflow-example">
+                        <strong>Emergency (Weekend/After-Hours):</strong> +100-150%
+                        <br>Example: Fix needed by Monday = $2,000 fix becomes $4,000-5,000
+                    </div>
+
+                    <h3>Emergency Support Rates</h3>
+                    <ul>
+                        <li><strong>Same-Day Response:</strong> $300-500 emergency call-out fee + hourly</li>
+                        <li><strong>After-Hours (6pm-9am):</strong> 1.5x normal hourly rate</li>
+                        <li><strong>Weekend/Holiday:</strong> 2x normal hourly rate</li>
+                        <li><strong>Critical System Down:</strong> $500-1,000 minimum + 2.5x hourly</li>
+                    </ul>
+
+                    <div class="tip">
+                        <strong>💡 Pro Tip:</strong> Always require 50% upfront for rush work. The urgency proves they have budget and motivation. Don't discount your expertise for their poor planning!
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">📋</span> Scope Change Rate Card</h2>
+                    <p>Protect your profitability with clear pricing for changes outside original scope:</p>
+                    
+                    <h3>Minor Changes (Within Scope Spirit)</h3>
+                    <div class="workflow-example">
+                        <strong>Small Modifications:</strong> $150-300 per change
+                        <br>Examples: Change notification recipient, adjust trigger timing, modify filter criteria
+                    </div>
+
+                    <h3>Medium Changes (New Functionality)</h3>
+                    <div class="workflow-example">
+                        <strong>Additional Integrations:</strong> $500-1,500 each
+                        <br>Examples: Add Slack notifications, integrate new app, add data transformation
+                    </div>
+                    
+                    <div class="workflow-example">
+                        <strong>New Workflow Branches:</strong> $800-2,500 each
+                        <br>Examples: Add conditional logic paths, create approval workflows, add error handling
+                    </div>
+
+                    <h3>Major Changes (Scope Expansion)</h3>
+                    <div class="workflow-example">
+                        <strong>Additional Complete Workflows:</strong> $1,500-5,000 each
+                        <br>Examples: Entirely new automation process, additional use case
+                    </div>
+                    
+                    <div class="workflow-example">
+                        <strong>Architecture Changes:</strong> 20-40% of original project cost
+                        <br>Examples: Database restructuring, API changes, security upgrades
+                    </div>
+
+                    <h3>Change Request Process</h3>
+                    <ul>
+                        <li><strong>First 2 minor changes:</strong> Included (goodwill)</li>
+                        <li><strong>Changes 3+:</strong> Billable at rate card prices</li>
+                        <li><strong>All medium/major changes:</strong> Require written approval & 50% deposit</li>
+                        <li><strong>Multiple changes:</strong> Bundle into new mini-project (10-15% discount)</li>
+                    </ul>
+
+                    <div class="highlight">
+                        Document Everything! Use a Change Request Form with: Description, Impact, Cost, Timeline, Approval Signature 📝
+                    </div>
+                </div>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Pro Tip:</strong> Don't anchor to the low end. If you solve a $50,000/year problem, charging $5,000 is a bargain for them. Price confidently!
+                </div>
+            </div>
+
+            <!-- CALCULATOR SECTION -->
+            <div id="calculator" class="section">
+                <div class="card">
+                    <h2><span class="icon">🧮</span> Value Pricing Calculator</h2>
+                    <p>Calculate what you should charge based on the value you deliver:</p>
+                </div>
+
+                <div class="calculator">
+                    <div class="input-group">
+                        <label>Hours Currently Spent (per month)</label>
+                        <input type="number" id="hoursSpent" placeholder="e.g., 40" min="0">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Hourly Cost of Labor ($) - 2026 Average</label>
+                        <input type="number" id="hourlyCost" placeholder="e.g., 55" min="0" value="55">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Time Reduction with Automation (%)</label>
+                        <input type="number" id="timeReduction" placeholder="e.g., 80" min="0" max="100">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Monthly Cost of Errors/Mistakes ($)</label>
+                        <input type="number" id="errorCost" placeholder="e.g., 1500" min="0">
+                        <small style="color: #666; font-size: 0.8rem;">Include rework, customer refunds, compliance issues</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Error Reduction with Automation (%)</label>
+                        <input type="number" id="errorReduction" placeholder="e.g., 90" min="0" max="100">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Additional Revenue Impact ($/month)</label>
+                        <input type="number" id="revenueImpact" placeholder="e.g., 5000" min="0">
+                        <small style="color: #666; font-size: 0.8rem;">Faster processing = more deals closed</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Opportunity Cost Multiplier</label>
+                        <select id="opportunityCost">
+                            <option value="1.0">None - Staff will do same work</option>
+                            <option value="1.2" selected>Low - Staff can do 20% more valuable work</option>
+                            <option value="1.5">Medium - Staff can do 50% more valuable work</option>
+                            <option value="2.0">High - Staff can double their output value</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Scalability Value</label>
+                        <select id="scalabilityValue">
+                            <option value="0">No scaling benefit</option>
+                            <option value="1.3" selected>Can handle 30% more volume</option>
+                            <option value="1.5">Can handle 50% more volume</option>
+                            <option value="2.0">Can handle 2x volume without hiring</option>
+                            <option value="3.0">Can handle 3x volume without hiring</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Your Value Capture Rate (%)</label>
+                        <select id="captureRate">
+                            <option value="20">20% - Conservative/Competitive Market</option>
+                            <option value="25">25% - Standard Market Rate</option>
+                            <option value="30" selected>30% - Established Expertise</option>
+                            <option value="35">35% - Specialized Industry</option>
+                            <option value="40">40% - Premium Positioning</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Calculate For:</label>
+                        <select id="timeframe">
+                            <option value="monthly" selected>Monthly Value</option>
+                            <option value="annual">Annual Value</option>
+                        </select>
+                    </div>
+
+                    <button class="calc-btn" onclick="calculatePrice()">Calculate My Price 🚀</button>
+
+                    <div id="calcResult" class="result">
+                        <h3>Your Recommended Pricing:</h3>
+                        <div class="value" id="monthlyPrice">$0</div>
+                        <p style="margin-top: 8px; font-size: 0.9rem;" id="priceLabel">Monthly Retainer Value</p>
+                        
+                        <div style="margin-top: 16px; padding-top: 16px; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="font-size: 0.9rem; margin-bottom: 8px;">
+                                <strong>Client's Total Benefit:</strong> <span id="clientBenefit">$0</span><span id="benefitPeriod">/mo</span>
+                            </div>
+                            <div style="font-size: 0.85rem; margin-bottom: 6px;">
+                                → Time Savings: <span id="timeSavings">$0</span>
+                            </div>
+                            <div style="font-size: 0.85rem; margin-bottom: 6px;">
+                                → Error Reduction: <span id="errorSavings">$0</span>
+                            </div>
+                            <div style="font-size: 0.85rem; margin-bottom: 6px;">
+                                → Revenue Impact: <span id="revenueBenefit">$0</span>
+                            </div>
+                            <div style="font-size: 0.85rem; margin-bottom: 12px;">
+                                → Scalability Value: <span id="scalabilityBenefit">$0</span>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 12px; padding-top: 12px; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="font-size: 0.9rem; margin-bottom: 8px;">
+                                <strong>One-Time Setup Fee:</strong> <span id="setupPrice">$0</span>
+                            </div>
+                            <div style="font-size: 0.85rem;">
+                                <strong>ROI Timeline:</strong> <span id="roiTimeline">N/A</span>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.2); border-radius: 6px; font-size: 0.85rem;">
+                            <strong>💡 Pitch This:</strong> "This automation saves you <span id="pitchSavings">$0</span><span id="pitchPeriod"></span> while you invest <span id="pitchCost">$0</span><span id="pitchPeriod2"></span>. That's a <span id="pitchROI">0</span>% return!"
+                        </div>
+                    </div>
+
+                    <div id="roiProjection" class="result" style="background: linear-gradient(135deg, #7c3aed 0%, #db2777 100%); margin-top: 16px; display: none;">
+                        <h3>📊 3-Year ROI Projection</h3>
+                        <div style="text-align: left; margin-top: 12px;">
+                            <div style="margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.3);">
+                                <div style="font-size: 0.9rem; margin-bottom: 4px;">
+                                    <strong>Year 1:</strong>
+                                </div>
+                                <div style="font-size: 0.85rem; margin-left: 12px;">
+                                    Investment: <span id="year1Investment">$0</span>
+                                    <br>Value Delivered: <span id="year1Value">$0</span>
+                                    <br>Net Benefit: <span id="year1Net">$0</span>
+                                    <br><strong style="color: #fbbf24;">ROI: <span id="year1ROI">0</span>%</strong>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.3);">
+                                <div style="font-size: 0.9rem; margin-bottom: 4px;">
+                                    <strong>Year 2:</strong> <span style="font-size: 0.75rem; opacity: 0.9;">(15% efficiency gains)</span>
+                                </div>
+                                <div style="font-size: 0.85rem; margin-left: 12px;">
+                                    Investment: <span id="year2Investment">$0</span>
+                                    <br>Value Delivered: <span id="year2Value">$0</span>
+                                    <br>Net Benefit: <span id="year2Net">$0</span>
+                                    <br><strong style="color: #fbbf24;">ROI: <span id="year2ROI">0</span>%</strong>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.3);">
+                                <div style="font-size: 0.9rem; margin-bottom: 4px;">
+                                    <strong>Year 3:</strong> <span style="font-size: 0.75rem; opacity: 0.9;">(30% efficiency gains)</span>
+                                </div>
+                                <div style="font-size: 0.85rem; margin-left: 12px;">
+                                    Investment: <span id="year3Investment">$0</span>
+                                    <br>Value Delivered: <span id="year3Value">$0</span>
+                                    <br>Net Benefit: <span id="year3Net">$0</span>
+                                    <br><strong style="color: #fbbf24;">ROI: <span id="year3ROI">0</span>%</strong>
+                                </div>
+                            </div>
+                            
+                            <div style="background: rgba(255,255,255,0.2); padding: 12px; border-radius: 6px; margin-top: 12px;">
+                                <div style="font-size: 1rem; margin-bottom: 8px;">
+                                    <strong>3-Year Totals:</strong>
+                                </div>
+                                <div style="font-size: 0.9rem;">
+                                    Total Investment: <span id="total3YearInvestment">$0</span>
+                                    <br>Total Value: <span id="total3YearValue">$0</span>
+                                    <br><strong style="font-size: 1.1rem; color: #fbbf24;">Total Net Benefit: <span id="total3YearNet">$0</span></strong>
+                                    <br><strong style="font-size: 1.1rem; color: #fbbf24;">Average Annual ROI: <span id="avg3YearROI">0</span>%</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 How to Use:</strong> This enhanced calculator captures the FULL value of your automation:
+                    <br><br>
+                    <strong>Time Savings:</strong> Direct labor cost reduction
+                    <br><strong>Error Costs:</strong> Mistakes, rework, refunds, compliance violations
+                    <br><strong>Opportunity Cost:</strong> What could staff do instead with freed time?
+                    <br><strong>Scalability:</strong> Can they grow without hiring more people?
+                    <br><strong>Revenue Impact:</strong> Faster processing = more deals closed
+                </div>
+
+                <div class="workflow-example">
+                    <strong>📝 Comprehensive Example:</strong>
+                    <br>• Client spends 50 hrs/month on data entry ($55/hr labor = $2,750)
+                    <br>• Makes ~5 errors/month costing $300 each in fixes ($1,500)
+                    <br>• Your automation reduces time by 90% and errors by 95%
+                    <br>• Freed staff can do 50% more valuable client work
+                    <br>• Can handle 2x volume without hiring ($2,750 avoided cost)
+                    <br><br>
+                    <strong>Total Monthly Value:</strong>
+                    <br>→ Time savings: $2,750 × 0.9 × 1.5 (opportunity) = $3,712
+                    <br>→ Error reduction: $1,500 × 0.95 = $1,425
+                    <br>→ Scalability: $2,750 × 50% = $1,375
+                    <br>→ <strong>Total: $6,512/month value</strong>
+                    <br><br>
+                    <strong>Your Pricing (30% capture):</strong>
+                    <br>→ Monthly retainer: $1,954/month
+                    <br>→ Setup project: $5,862
+                    <br>→ Client still saves $4,558/month!
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">🎓</span> Complete Pricing Scenario</h2>
+                    <p><strong>Scenario:</strong> Healthcare clinic wants patient appointment reminder automation</p>
+                    
+                    <h3>Base Project Calculation:</h3>
+                    <div style="background: #f8f9fa; padding: 12px; border-radius: 6px; margin: 10px 1%; font-size: 0.9rem;">
+                        • Staff time: 20 hrs/mo calling patients ($55/hr) = $1,100
+                        <br>• No-show errors: $800/mo in lost revenue
+                        <br>• Automation reduces time 95%, errors 90%
+                        <br>• Base value: ~$1,800/mo
+                        <br>• <strong>Base price: $6,000 setup + $540/mo retainer</strong>
+                    </div>
+
+                    <h3>Add Industry Premium:</h3>
+                    <div style="background: #fff3cd; padding: 12px; border-radius: 6px; margin: 10px 1%; font-size: 0.9rem;">
+                        Healthcare +45% = <strong>$8,700 setup + $783/mo</strong>
+                    </div>
+
+                    <h3>Client Needs Rush (2 weeks):</h3>
+                    <div style="background: #ffe4e1; padding: 12px; border-radius: 6px; margin: 10px 1%; font-size: 0.9rem;">
+                        Priority Rush +60% = <strong>$13,920 setup + $783/mo</strong>
+                    </div>
+
+                    <h3>Mid-Project Scope Changes:</h3>
+                    <div style="background: #e7f3ff; padding: 12px; border-radius: 6px; margin: 10px 1%; font-size: 0.9rem;">
+                        • Add SMS reminders: +$1,200
+                        <br>• Integrate insurance verification: +$2,500
+                        <br>• Add Spanish language support: +$800
+                        <br>• <strong>Additional charges: $4,500</strong>
+                    </div>
+
+                    <h3>Final Project Total:</h3>
+                    <div class="highlight" style="text-align: left;">
+                        <strong>Setup: $18,420</strong>
+                        <br><strong>Monthly: $783/month</strong>
+                        <br><br>
+                        <strong>3-Year Client ROI:</strong>
+                        <br>• Total Investment: $46,608
+                        <br>• Value Delivered: $78,300 (with efficiency gains)
+                        <br>• <strong>Net Benefit: $31,692 (68% ROI)</strong>
+                    </div>
+
+                    <div class="tip">
+                        <strong>💡 Key Takeaway:</strong> This example shows how to stack premiums professionally. The client pays $18,420 upfront but this is a tiny fraction of the $78K+ value they'll receive over 3 years. You earned $18,420 for ~2 weeks of work!
+                    </div>
+                </div>
+            </div>
+
+            <!-- HOURLY RATE CALCULATOR -->
+            <div id="hourly-calc" class="section">
+                <div class="card">
+                    <h2><span class="icon">💵</span> Hourly Rate Calculator</h2>
+                    <p>Calculate the MINIMUM hourly rate you need to charge to actually make a living as an n8n consultant.</p>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Why This Matters:</strong> Most beginners charge way too little because they forget about taxes, unbillable time, and business expenses. This calculator shows your TRUE minimum rate.
+                </div>
+
+                <div class="calculator">
+                    <div class="input-group">
+                        <label>Desired Annual Salary ($)</label>
+                        <input type="number" id="desiredSalary" placeholder="e.g., 80000" min="0" value="80000">
+                        <small style="color: #666; font-size: 0.8rem;">What you want to take home personally</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Income Tax Rate (%)</label>
+                        <input type="number" id="taxRate" placeholder="e.g., 30" min="0" max="100" value="30">
+                        <small style="color: #666; font-size: 0.8rem;">Federal + State + Self-Employment (typically 25-35%)</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Annual Business Expenses ($)</label>
+                        <input type="number" id="businessExpenses" placeholder="e.g., 12000" min="0" value="12000">
+                        <small style="color: #666; font-size: 0.8rem;">Software, insurance, marketing, equipment, office</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Billable Weeks Per Year</label>
+                        <input type="number" id="billableWeeks" placeholder="e.g., 46" min="1" max="52" value="46">
+                        <small style="color: #666; font-size: 0.8rem;">52 weeks - vacation - holidays - sick days (typically 46-48)</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Billable Hours Per Week</label>
+                        <input type="number" id="billableHours" placeholder="e.g., 25" min="1" max="60" value="25">
+                        <small style="color: #666; font-size: 0.8rem;">Not 40! Account for admin, sales, learning (typically 20-30)</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Desired Profit Margin (%)</label>
+                        <input type="number" id="profitMargin" placeholder="e.g., 20" min="0" max="100" value="20">
+                        <small style="color: #666; font-size: 0.8rem;">Buffer for growth, slow months, reinvestment (15-25% typical)</small>
+                    </div>
+
+                    <button class="calc-btn" onclick="calculateHourlyRate()">Calculate My Minimum Rate 💰</button>
+
+                    <div id="hourlyResult" class="result">
+                        <h3>Your Required Hourly Rate:</h3>
+                        <div class="value" id="minHourlyRate">$0</div>
+                        <p style="margin-top: 8px; font-size: 0.9rem;">Minimum to cover all expenses + desired salary</p>
+                        
+                        <div style="margin-top: 16px; padding-top: 16px; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="font-size: 0.9rem; text-align: left;">
+                                <strong>Annual Breakdown:</strong>
+                                <div style="margin: 8px 0; font-size: 0.85rem;">
+                                    • Desired Salary: <span id="salaryBreakdown">$0</span>
+                                    <br>• Taxes: <span id="taxBreakdown">$0</span>
+                                    <br>• Business Expenses: <span id="expensesBreakdown">$0</span>
+                                    <br>• Profit Buffer: <span id="profitBreakdown">$0</span>
+                                    <br><strong>• Total Revenue Needed: <span id="totalRevNeeded">$0</span></strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 16px; padding-top: 16px; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="font-size: 0.9rem; text-align: left;">
+                                <strong>Billable Capacity:</strong>
+                                <div style="margin: 8px 0; font-size: 0.85rem;">
+                                    • <span id="billableWeeksDisplay">0</span> weeks × <span id="billableHoursDisplay">0</span> hrs/week
+                                    <br>• <strong>Total Billable Hours/Year: <span id="totalBillableHours">0</span></strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.2); border-radius: 6px; font-size: 0.85rem;">
+                            <strong>💡 Reality Check:</strong>
+                            <br>At <span id="checkRate">$0</span>/hr working <span id="checkHours">0</span> billable hrs/year:
+                            <br>• You'll make <span id="checkRevenue">$0</span>/year revenue
+                            <br>• After taxes & expenses: <span id="checkTakeHome">$0</span> take-home
+                        </div>
+                    </div>
+                </div>
+
+                <div class="workflow-example">
+                    <strong>📊 Real Example:</strong>
+                    <br>• Want $80K salary + $12K expenses + 20% profit = $138K needed
+                    <br>• 46 weeks × 25 billable hrs = 1,150 hours/year
+                    <br>• $138,000 ÷ 1,150 hours = <strong>$120/hour minimum</strong>
+                    <br><br>If you charge $75/hr thinking it's good, you're actually losing money!
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">📈</span> Hourly Rate Benchmarks (2026)</h2>
+                    
+                    <h3>Beginner (0-1 year n8n experience)</h3>
+                    <p><strong>$75-120/hour</strong> - Building portfolio, learning</p>
+
+                    <h3>Intermediate (1-2 years experience)</h3>
+                    <p><strong>$120-180/hour</strong> - Proven track record, specializing</p>
+
+                    <h3>Advanced (2-3 years experience)</h3>
+                    <p><strong>$180-250/hour</strong> - Expert in niche, premium clients</p>
+
+                    <h3>Expert (3+ years, specialized)</h3>
+                    <p><strong>$250-400+/hour</strong> - Thought leader, complex systems</p>
+
+                    <div class="tip">
+                        <strong>💡 Pro Tip:</strong> Your calculated minimum is your FLOOR, not your ceiling. If the market can bear higher rates (and for n8n specialists, it often can), charge more!
+                    </div>
+                </div>
+            </div>
+
+            <!-- TIME ESTIMATOR CALCULATOR -->
+            <div id="time-calc" class="section">
+                <div class="card">
+                    <h2><span class="icon">⏱️</span> Project Time Estimator</h2>
+                    <p>Stop underestimating! Get realistic time estimates for your n8n projects including all the "hidden" work.</p>
+                </div>
+
+                <div class="highlight">
+                    Beginners typically underestimate by 2-3x. This calculator accounts for EVERYTHING! 🎯
+                </div>
+
+                <div class="calculator">
+                    <div class="input-group">
+                        <label>Number of Workflows</label>
+                        <input type="number" id="numWorkflows" placeholder="e.g., 5" min="1" value="5">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Workflow Complexity</label>
+                        <select id="workflowComplexity">
+                            <option value="2">Simple - Basic trigger-action (2 hrs each)</option>
+                            <option value="5" selected>Medium - Multiple steps, conditions (5 hrs each)</option>
+                            <option value="10">Complex - Advanced logic, custom code (10 hrs each)</option>
+                            <option value="15">Very Complex - Multiple integrations, error handling (15 hrs each)</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Number of App Integrations</label>
+                        <input type="number" id="numIntegrations" placeholder="e.g., 3" min="0" value="3">
+                        <small style="color: #666; font-size: 0.8rem;">Each new app needs setup, testing, auth (2 hrs each)</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Custom JavaScript Functions Needed?</label>
+                        <select id="customCode">
+                            <option value="0">None</option>
+                            <option value="5">A few (5 hours)</option>
+                            <option value="10" selected>Moderate (10 hours)</option>
+                            <option value="20">Extensive (20 hours)</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Error Handling & Monitoring</label>
+                        <select id="errorHandling">
+                            <option value="0">Basic (included in workflow time)</option>
+                            <option value="3" selected>Standard - Notifications, retries (3 hrs)</option>
+                            <option value="8">Advanced - Full logging, alerting (8 hrs)</option>
+                            <option value="15">Enterprise - Complete monitoring system (15 hrs)</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Documentation & Training</label>
+                        <select id="documentation">
+                            <option value="2">Minimal - Basic notes (2 hrs)</option>
+                            <option value="5" selected>Standard - User guide, video (5 hrs)</option>
+                            <option value="10">Comprehensive - Full docs, training session (10 hrs)</option>
+                            <option value="15">Enterprise - Complete documentation, team training (15 hrs)</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Client Experience Level</label>
+                        <select id="clientExperience">
+                            <option value="1.0">Technical - Understands automation (no extra time)</option>
+                            <option value="1.2" selected>Business User - Needs some explanation (+20%)</option>
+                            <option value="1.5">Complete Beginner - Lots of hand-holding (+50%)</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Expected Revision Rounds</label>
+                        <select id="revisions">
+                            <option value="1.0">0-1 rounds (well-defined scope)</option>
+                            <option value="1.15" selected>2-3 rounds (normal project) (+15%)</option>
+                            <option value="1.3">4-5 rounds (unclear requirements) (+30%)</option>
+                            <option value="1.5">Many rounds (scope not defined) (+50%)</option>
+                        </select>
+                    </div>
+
+                    <button class="calc-btn" onclick="calculateProjectTime()">Calculate Realistic Time ⏰</button>
+
+                    <div id="timeResult" class="result">
+                        <h3>Estimated Project Hours:</h3>
+                        <div class="value" id="totalProjectHours">0</div>
+                        <p style="margin-top: 8px; font-size: 0.9rem;">Total hours including ALL work</p>
+                        
+                        <div style="margin-top: 16px; padding-top: 16px; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="font-size: 0.9rem; text-align: left;">
+                                <strong>Time Breakdown:</strong>
+                                <div style="margin: 8px 0; font-size: 0.85rem;">
+                                    • Core Workflow Development: <span id="coreHours">0</span> hrs
+                                    <br>• Integration Setup: <span id="integrationHours">0</span> hrs
+                                    <br>• Custom Code: <span id="codeHours">0</span> hrs
+                                    <br>• Error Handling: <span id="errorHours">0</span> hrs
+                                    <br>• Documentation: <span id="docHours">0</span> hrs
+                                    <br>• Testing & QA: <span id="testingHours">0</span> hrs (15% of dev time)
+                                    <br>• Client Meetings: <span id="meetingHours">0</span> hrs (10% of total)
+                                    <br>• Buffer for Revisions: <span id="revisionHours">0</span> hrs
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 16px; padding-top: 16px; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="font-size: 0.9rem; text-align: left;">
+                                <strong>Timeline Estimates:</strong>
+                                <div style="margin: 8px 0; font-size: 0.85rem;">
+                                    • Working Full-Time (40 hrs/wk): <span id="fullTimeWeeks">0</span> weeks
+                                    <br>• Working Part-Time (20 hrs/wk): <span id="partTimeWeeks">0</span> weeks
+                                    <br>• Side Project (10 hrs/wk): <span id="sideProjectWeeks">0</span> weeks
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.2); border-radius: 6px; font-size: 0.85rem;">
+                            <strong>💰 Pricing Recommendations:</strong>
+                            <br>At <span id="timeEstHours">0</span> hours:
+                            <br>• $100/hr rate = <span id="pricing100">$0</span>
+                            <br>• $150/hr rate = <span id="pricing150">$0</span>
+                            <br>• $200/hr rate = <span id="pricing200">$0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="workflow-example">
+                    <strong>⚠️ Common Underestimation:</strong>
+                    <br><br><strong>What Beginners Think:</strong>
+                    <br>"5 workflows × 3 hours each = 15 hours total"
+                    <br><br><strong>Reality:</strong>
+                    <br>• 5 medium workflows: 25 hrs
+                    <br>• 3 integrations: 6 hrs
+                    <br>• Custom code: 10 hrs
+                    <br>• Error handling: 3 hrs
+                    <br>• Documentation: 5 hrs
+                    <br>• Testing: 7 hrs
+                    <br>• Meetings: 6 hrs
+                    <br>• Revisions buffer: 10 hrs
+                    <br>• <strong>ACTUAL TOTAL: 72 hours!</strong>
+                    <br><br>That's 4.8x more than the beginner estimate!
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">⚡</span> Quick Time Multipliers</h2>
+                    <p>Starting from basic workflow time, multiply by these factors:</p>
+                    
+                    <ul>
+                        <li><strong>Testing & QA:</strong> ×1.15 (add 15%)</li>
+                        <li><strong>Documentation:</strong> ×1.10 (add 10%)</li>
+                        <li><strong>Client Meetings:</strong> ×1.10 (add 10%)</li>
+                        <li><strong>Unclear Requirements:</strong> ×1.30 (add 30%)</li>
+                        <li><strong>New Technology:</strong> ×1.25 (add 25% learning time)</li>
+                        <li><strong>Difficult Client:</strong> ×1.20 (add 20% for extra comms)</li>
+                    </ul>
+
+                    <div class="tip">
+                        <strong>💡 Pro Tip:</strong> Always add a 20% contingency buffer for unexpected issues. If you don't use it, you finish early and look like a hero!
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAYMENT TERMS CALCULATOR -->
+            <div id="payment-calc" class="section">
+                <div class="card">
+                    <h2><span class="icon">💳</span> Payment Terms Calculator</h2>
+                    <p>Calculate your payment milestones to protect cash flow and prevent scope creep.</p>
+                </div>
+
+                <div class="highlight">
+                    Never work for free! Set up payment milestones to ensure you get paid as you deliver value. 💰
+                </div>
+
+                <div class="calculator">
+                    <div class="input-group">
+                        <label>Total Project Price ($)</label>
+                        <input type="number" id="projectPrice" placeholder="e.g., 10000" min="0" value="10000">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Payment Structure</label>
+                        <select id="paymentStructure" onchange="updatePaymentLabels()">
+                            <option value="50-25-25" selected>50/25/25 - Standard (50% upfront, 25% mid, 25% final)</option>
+                            <option value="50-50">50/50 - Simple (50% upfront, 50% on delivery)</option>
+                            <option value="33-33-33">33/33/33 - Three Equal Payments</option>
+                            <option value="40-30-30">40/30/30 - Conservative (40% upfront, 30% mid, 30% final)</option>
+                            <option value="60-40">60/40 - High Upfront (60% to start, 40% on delivery)</option>
+                            <option value="25-25-25-25">25/25/25/25 - Four Milestones (long projects)</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Project Duration (weeks)</label>
+                        <input type="number" id="projectDuration" placeholder="e.g., 6" min="1" value="6">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Payment Terms (days to pay)</label>
+                        <select id="paymentTermsDays">
+                            <option value="0">Due Immediately</option>
+                            <option value="7" selected>Net 7 days</option>
+                            <option value="14">Net 14 days</option>
+                            <option value="30">Net 30 days</option>
+                        </select>
+                    </div>
+
+                    <button class="calc-btn" onclick="calculatePaymentTerms()">Calculate Payment Schedule 📅</button>
+
+                    <div id="paymentResult" class="result">
+                        <h3>Your Payment Schedule:</h3>
+                        
+                        <div id="paymentMilestones" style="margin-top: 16px; text-align: left;">
+                            <!-- Milestones will be inserted here by JavaScript -->
+                        </div>
+
+                        <div style="margin-top: 16px; padding-top: 16px; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="font-size: 0.9rem; text-align: left;">
+                                <strong>Cash Flow Summary:</strong>
+                                <div style="margin: 8px 0; font-size: 0.85rem;">
+                                    • Total Project Value: <span id="paymentTotal">$0</span>
+                                    <br>• First Payment (Start): <span id="firstPayment">$0</span>
+                                    <br>• Expected Final Payment Date: <span id="finalPaymentDate">Week X</span>
+                                    <br>• Actual Cash in Bank: <span id="actualCashDate">Week Y</span> (after payment terms)
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.2); border-radius: 6px; font-size: 0.85rem;">
+                            <strong>📋 Invoice Schedule:</strong>
+                            <div id="invoiceSchedule" style="margin-top: 8px;">
+                                <!-- Invoice schedule will be inserted here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">📜</span> Payment Structure Best Practices</h2>
+                    
+                    <h3>50/25/25 (Recommended for Most Projects)</h3>
+                    <ul>
+                        <li><strong>50% Upfront:</strong> Before any work starts - covers your risk</li>
+                        <li><strong>25% Midpoint:</strong> At 50% completion - keeps project funded</li>
+                        <li><strong>25% Final:</strong> On delivery - ensures you finish strong</li>
+                    </ul>
+
+                    <h3>When to Use Different Structures:</h3>
+                    <div class="workflow-example">
+                        <strong>50/50:</strong> Small projects under $3,000 or very trusted clients
+                    </div>
+                    
+                    <div class="workflow-example">
+                        <strong>60/40:</strong> New clients or risky projects - get more upfront
+                    </div>
+                    
+                    <div class="workflow-example">
+                        <strong>33/33/33:</strong> Medium projects (4-8 weeks) with clear milestones
+                    </div>
+                    
+                    <div class="workflow-example">
+                        <strong>25/25/25/25:</strong> Long projects (8+ weeks) to maintain cash flow
+                    </div>
+
+                    <h3>Non-Negotiable Rules:</h3>
+                    <ul>
+                        <li><strong>NEVER 0% upfront:</strong> Minimum 30-50% deposit always</li>
+                        <li><strong>Get paid BEFORE delivery:</strong> Never "Net 30 after completion"</li>
+                        <li><strong>No work until deposit clears:</strong> Protect yourself from bad checks</li>
+                        <li><strong>Stop work if payment is late:</strong> Professional, but firm</li>
+                        <li><strong>Use contracts:</strong> Every payment milestone in writing</li>
+                    </ul>
+                </div>
+
+                <div class="workflow-example">
+                    <strong>💰 Cash Flow Example:</strong>
+                    <br><br><strong>$10,000 Project / 6 weeks / 50-25-25 structure:</strong>
+                    <br><br>Week 0: Invoice $5,000 (50%)
+                    <br>Week 1: Receive $5,000 → Start work
+                    <br>Week 3: Invoice $2,500 (25%) at midpoint
+                    <br>Week 4: Receive $2,500 → Continue work
+                    <br>Week 6: Invoice $2,500 (25%) on delivery
+                    <br>Week 7: Receive $2,500 → Transfer final files
+                    <br><br><strong>Why This Works:</strong>
+                    <br>• You're never more than 3 weeks out from payment
+                    <br>• Client pays as they see progress
+                    <br>• Final payment is small (less likely to dispute)
+                    <br>• You maintain positive cash flow entire project
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Pro Tip:</strong> For retainers, ALWAYS bill at the START of the month, not the end. This ensures you're paid for work you're about to do, not work you've already done. If they cancel mid-month, you're still covered!
+                </div>
+            </div>
+
+            <!-- MONTHLY REVENUE PLANNER -->
+            <div id="revenue-calc" class="section">
+                <div class="card">
+                    <h2><span class="icon">📊</span> Monthly Revenue Planner</h2>
+                    <p>Plan how many clients and projects you need to hit your monthly income goals.</p>
+                </div>
+
+                <div class="highlight">
+                    Stop guessing! Know exactly how many projects and retainers you need each month. 🎯
+                </div>
+
+                <div class="calculator">
+                    <div class="input-group">
+                        <label>Monthly Income Goal ($)</label>
+                        <input type="number" id="monthlyGoal" placeholder="e.g., 10000" min="0" value="10000">
+                        <small style="color: #666; font-size: 0.8rem;">What you want to earn per month</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Current Monthly Recurring Revenue (MRR) ($)</label>
+                        <input type="number" id="currentMRR" placeholder="e.g., 2000" min="0" value="0">
+                        <small style="color: #666; font-size: 0.8rem;">Existing retainer income you already have</small>
+                    </div>
+
+                    <h3 style="margin: 20px 0 10px 0; color: #2d3748; font-size: 1rem;">Project Mix Strategy:</h3>
+
+                    <div class="input-group">
+                        <label>Starter Projects per Month</label>
+                        <input type="number" id="starterProjects" placeholder="e.g., 2" min="0" value="0" oninput="calculateRevenuePlan()">
+                        <small style="color: #666; font-size: 0.8rem;">$1,500-4,000 each</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Average Starter Project Price ($)</label>
+                        <input type="number" id="starterPrice" placeholder="e.g., 2500" min="0" value="2500">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Growth Projects per Month</label>
+                        <input type="number" id="growthProjects" placeholder="e.g., 1" min="0" value="0" oninput="calculateRevenuePlan()">
+                        <small style="color: #666; font-size: 0.8rem;">$4,000-12,000 each</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Average Growth Project Price ($)</label>
+                        <input type="number" id="growthPrice" placeholder="e.g., 7500" min="0" value="7500">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Enterprise Projects per Month</label>
+                        <input type="number" id="enterpriseProjects" placeholder="e.g., 0" min="0" value="0" oninput="calculateRevenuePlan()">
+                        <small style="color: #666; font-size: 0.8rem;">$12,000-40,000 each</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Average Enterprise Project Price ($)</label>
+                        <input type="number" id="enterprisePrice" placeholder="e.g., 20000" min="0" value="20000">
+                    </div>
+
+                    <h3 style="margin: 20px 0 10px 0; color: #2d3748; font-size: 1rem;">Retainer Mix:</h3>
+
+                    <div class="input-group">
+                        <label>Basic Retainers (New This Month)</label>
+                        <input type="number" id="basicRetainers" placeholder="e.g., 1" min="0" value="0" oninput="calculateRevenuePlan()">
+                        <small style="color: #666; font-size: 0.8rem;">$800-2,500/mo each</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Average Basic Retainer Price ($)</label>
+                        <input type="number" id="basicRetainerPrice" placeholder="e.g., 1500" min="0" value="1500">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Standard Retainers (New This Month)</label>
+                        <input type="number" id="standardRetainers" placeholder="e.g., 0" min="0" value="0" oninput="calculateRevenuePlan()">
+                        <small style="color: #666; font-size: 0.8rem;">$2,500-6,000/mo each</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Average Standard Retainer Price ($)</label>
+                        <input type="number" id="standardRetainerPrice" placeholder="e.g., 4000" min="0" value="4000">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Premium Retainers (New This Month)</label>
+                        <input type="number" id="premiumRetainers" placeholder="e.g., 0" min="0" value="0" oninput="calculateRevenuePlan()">
+                        <small style="color: #666; font-size: 0.8rem;">$6,000-15,000/mo each</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Average Premium Retainer Price ($)</label>
+                        <input type="number" id="premiumRetainerPrice" placeholder="e.g., 8000" min="0" value="8000">
+                    </div>
+
+                    <button class="calc-btn" onclick="calculateRevenuePlan()">Calculate Revenue Plan 📈</button>
+
+                    <div id="revenueResult" class="result">
+                        <h3>Your Monthly Revenue Forecast:</h3>
+                        <div class="value" id="totalMonthlyRevenue">$0</div>
+                        <p style="margin-top: 8px; font-size: 0.9rem;" id="goalStatus">vs. $0 goal</p>
+                        
+                        <div style="margin-top: 16px; padding-top: 16px; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="font-size: 0.9rem; text-align: left;">
+                                <strong>Revenue Breakdown:</strong>
+                                <div style="margin: 8px 0; font-size: 0.85rem;">
+                                    <strong>Projects (One-Time):</strong>
+                                    <br>• Starter Projects: <span id="starterRevenue">$0</span> (<span id="starterCount">0</span> × <span id="starterAvg">$0</span>)
+                                    <br>• Growth Projects: <span id="growthRevenue">$0</span> (<span id="growthCount">0</span> × <span id="growthAvg">$0</span>)
+                                    <br>• Enterprise Projects: <span id="enterpriseRevenue">$0</span> (<span id="enterpriseCount">0</span> × <span id="enterpriseAvg">$0</span>)
+                                    <br><strong>Subtotal Projects: <span id="totalProjectRevenue">$0</span></strong>
+                                </div>
+                                <div style="margin: 12px 0 8px 0; font-size: 0.85rem;">
+                                    <strong>Recurring (Monthly):</strong>
+                                    <br>• Existing MRR: <span id="existingMRR">$0</span>
+                                    <br>• Basic Retainers: <span id="basicRevenue">$0</span> (<span id="basicCount">0</span> × <span id="basicAvg">$0</span>)
+                                    <br>• Standard Retainers: <span id="standardRevenue">$0</span> (<span id="standardCount">0</span> × <span id="standardAvg">$0</span>)
+                                    <br>• Premium Retainers: <span id="premiumRevenue">$0</span> (<span id="premiumCount">0</span> × <span id="premiumAvg">$0</span>)
+                                    <br><strong>New MRR This Month: <span id="newMRR">$0</span></strong>
+                                    <br><strong>Total MRR: <span id="totalMRR">$0</span></strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 16px; padding-top: 16px; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="font-size: 0.9rem; text-align: left;">
+                                <strong>Business Health Metrics:</strong>
+                                <div style="margin: 8px 0; font-size: 0.85rem;">
+                                    • MRR as % of Total: <span id="mrrPercentage">0</span>% <span id="mrrHealth" style="font-weight: 600;"></span>
+                                    <br>• Revenue Mix: <span id="revenueMix">0% Projects / 0% Recurring</span>
+                                    <br>• Total Active Clients: <span id="totalClients">0</span>
+                                    <br>• Average Revenue Per Client: <span id="avgRevenuePerClient">$0</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="goalGap" style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.2); border-radius: 6px; font-size: 0.85rem; display: none;">
+                            <strong>⚠️ Gap to Goal: <span id="gapAmount">$0</span></strong>
+                            <div style="margin-top: 8px;" id="gapSuggestions"></div>
+                        </div>
+
+                        <div id="goalMet" style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.2); border-radius: 6px; font-size: 0.85rem; display: none;">
+                            <strong>🎉 Goal Exceeded by: <span id="excessAmount">$0</span></strong>
+                            <div style="margin-top: 8px;">You're crushing it! Consider raising your goal or reinvesting in growth.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">🎯</span> Revenue Planning Strategies</h2>
+                    
+                    <h3>The 60/40 Rule (Recommended)</h3>
+                    <div class="workflow-example">
+                        <strong>Target Mix:</strong> 60% Recurring (MRR) + 40% Projects
+                        <br><br>Why: Predictable income from retainers + growth from new projects
+                        <br>Example: $10K goal = $6K MRR (4 retainers) + $4K projects (2 growth projects)
+                    </div>
+
+                    <h3>Growth Stage Strategy</h3>
+                    <div class="workflow-example">
+                        <strong>First 6 Months:</strong> 80% Projects + 20% Retainers
+                        <br>Focus: Build portfolio, prove value, then convert winners to retainers
+                    </div>
+
+                    <h3>Stable Business Strategy</h3>
+                    <div class="workflow-example">
+                        <strong>After Year 1:</strong> 70% Recurring + 30% Projects
+                        <br>Focus: Maximize predictable income, take selective new projects
+                    </div>
+
+                    <h3>Scaling Strategy</h3>
+                    <div class="workflow-example">
+                        <strong>Year 2+:</strong> 80% Recurring + 20% Premium Projects
+                        <br>Focus: High-value retainers, only take enterprise projects
+                    </div>
+                </div>
+
+                <div class="workflow-example">
+                    <strong>📊 Example Revenue Plan ($10K/month goal):</strong>
+                    <br><br><strong>Option 1 - Balanced Mix:</strong>
+                    <br>• 4 Basic Retainers @ $1,500 = $6,000/mo MRR
+                    <br>• 2 Growth Projects @ $2,000 = $4,000/mo
+                    <br>• <strong>Total: $10,000/mo ✓</strong>
+                    <br><br><strong>Option 2 - Premium Focus:</strong>
+                    <br>• 2 Standard Retainers @ $4,000 = $8,000/mo MRR
+                    <br>• 1 Enterprise Project @ $2,000 = $2,000/mo
+                    <br>• <strong>Total: $10,000/mo ✓</strong>
+                    <br><br><strong>Option 3 - High Volume:</strong>
+                    <br>• 2 Basic Retainers @ $1,200 = $2,400/mo MRR
+                    <br>• 3 Starter Projects @ $2,500 = $7,500/mo
+                    <br>• <strong>Total: $9,900/mo ✓</strong>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Pro Tip:</strong> Start with projects to build your pipeline, then convert your best 3-5 clients to retainers. This creates stable MRR while still allowing growth through new projects!
+                </div>
+            </div>
+
+            <!-- PROFITABILITY CHECKER -->
+            <div id="profit-calc" class="section">
+                <div class="card">
+                    <h2><span class="icon">🎯</span> Profitability Checker</h2>
+                    <p>Are you actually making money, or just staying busy? Check if your pricing is profitable.</p>
+                </div>
+
+                <div class="highlight">
+                    Busy ≠ Profitable! This calculator shows your REAL earnings per hour. 💰
+                </div>
+
+                <div class="calculator">
+                    <div class="input-group">
+                        <label>What are you analyzing?</label>
+                        <select id="profitType" onchange="toggleProfitInputs()">
+                            <option value="project">Single Project</option>
+                            <option value="retainer">Monthly Retainer</option>
+                            <option value="overall">Overall Business (Last Month)</option>
+                        </select>
+                    </div>
+
+                    <!-- Project Inputs -->
+                    <div id="projectInputs">
+                        <div class="input-group">
+                            <label>Project Revenue ($)</label>
+                            <input type="number" id="projectRevenue" placeholder="e.g., 8000" min="0" value="8000">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Actual Hours Spent</label>
+                            <input type="number" id="projectHours" placeholder="e.g., 50" min="0" value="50">
+                            <small style="color: #666; font-size: 0.8rem;">Be honest - count EVERYTHING (meetings, revisions, support)</small>
+                        </div>
+                    </div>
+
+                    <!-- Retainer Inputs -->
+                    <div id="retainerInputs" style="display: none;">
+                        <div class="input-group">
+                            <label>Monthly Retainer Fee ($)</label>
+                            <input type="number" id="retainerFee" placeholder="e.g., 3000" min="0" value="3000">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Hours Spent This Month</label>
+                            <input type="number" id="retainerHours" placeholder="e.g., 15" min="0" value="15">
+                        </div>
+                    </div>
+
+                    <!-- Overall Business Inputs -->
+                    <div id="overallInputs" style="display: none;">
+                        <div class="input-group">
+                            <label>Total Revenue Last Month ($)</label>
+                            <input type="number" id="overallRevenue" placeholder="e.g., 12000" min="0" value="12000">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Total Billable Hours Last Month</label>
+                            <input type="number" id="overallHours" placeholder="e.g., 80" min="0" value="80">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Monthly Business Expenses ($)</label>
+                            <input type="number" id="overallExpenses" placeholder="e.g., 1000" min="0" value="1000">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Your Target Hourly Rate ($)</label>
+                        <input type="number" id="targetRate" placeholder="e.g., 150" min="0" value="150">
+                        <small style="color: #666; font-size: 0.8rem;">What you calculated you need to charge</small>
+                    </div>
+
+                    <button class="calc-btn" onclick="calculateProfitability()">Analyze Profitability 📊</button>
+
+                    <div id="profitabilityResult" class="result">
+                        <h3>Profitability Analysis:</h3>
+                        <div class="value" id="effectiveRate">$0/hr</div>
+                        <p style="margin-top: 8px; font-size: 0.9rem;">Your actual effective hourly rate</p>
+                        
+                        <div style="margin-top: 16px; padding-top: 16px; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="font-size: 0.9rem; text-align: left;">
+                                <strong>The Numbers:</strong>
+                                <div style="margin: 8px 0; font-size: 0.85rem;">
+                                    • Total Revenue: <span id="profitRevenue">$0</span>
+                                    <br>• Total Hours: <span id="profitHours">0</span> hrs
+                                    <br>• Expenses: <span id="profitExpenses">$0</span>
+                                    <br>• Net Income: <span id="profitNet">$0</span>
+                                    <br>• Effective Rate: <span id="profitEffectiveRate">$0</span>/hr
+                                    <br>• Target Rate: <span id="profitTargetRate">$0</span>/hr
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="profitStatus" style="margin-top: 16px; padding: 12px; border-radius: 6px; font-size: 0.9rem;">
+                            <!-- Status will be inserted by JavaScript -->
+                        </div>
+
+                        <div style="margin-top: 16px; padding-top: 16px; border-top: 2px solid rgba(255,255,255,0.3);">
+                            <div style="font-size: 0.9rem; text-align: left;">
+                                <strong>Profitability Metrics:</strong>
+                                <div style="margin: 8px 0; font-size: 0.85rem;">
+                                    • Profit Margin: <span id="profitMarginPercent">0</span>%
+                                    <br>• Rate vs Target: <span id="rateVsTarget">0</span>%
+                                    <br>• Annual Projection: <span id="annualProjection">$0</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="profitRecommendations" style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.2); border-radius: 6px; font-size: 0.85rem;">
+                            <!-- Recommendations will be inserted by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">🚨</span> Profitability Warning Signs</h2>
+                    
+                    <h3>Red Flags (Stop Immediately!):</h3>
+                    <ul>
+                        <li><strong>Effective rate below $75/hr:</strong> You're working for less than entry-level</li>
+                        <li><strong>Under target by 50%+:</strong> Drastically underpriced</li>
+                        <li><strong>Profit margin under 20%:</strong> No buffer for slow months</li>
+                        <li><strong>Spending 60+ hrs on projects quoted for 30:</strong> Terrible estimating</li>
+                    </ul>
+
+                    <h3>Yellow Flags (Fix Soon):</h3>
+                    <ul>
+                        <li><strong>Effective rate $75-120/hr:</strong> Okay for beginners, but raise prices</li>
+                        <li><strong>Under target by 25-50%:</strong> Need price increase</li>
+                        <li><strong>Profit margin 20-30%:</strong> Adequate but could be better</li>
+                    </ul>
+
+                    <h3>Green Flags (You're Doing Great!):</h3>
+                    <ul>
+                        <li><strong>Effective rate $150+/hr:</strong> Solid professional rate</li>
+                        <li><strong>At or above target rate:</strong> Pricing strategy working</li>
+                        <li><strong>Profit margin 35%+:</strong> Healthy business</li>
+                        <li><strong>Consistent across projects:</strong> Good systems & processes</li>
+                    </ul>
+                </div>
+
+                <div class="workflow-example">
+                    <strong>📊 Real Profitability Examples:</strong>
+                    <br><br><strong>Example 1 - LOSING MONEY:</strong>
+                    <br>• Project: $5,000
+                    <br>• Hours: 65 hours
+                    <br>• Effective rate: $77/hr
+                    <br>• Target rate: $150/hr
+                    <br>• <strong>Status: UNPROFITABLE ❌ Lost $4,745!</strong>
+                    <br><br><strong>Example 2 - PROFITABLE:</strong>
+                    <br>• Project: $12,000
+                    <br>• Hours: 50 hours  
+                    <br>• Effective rate: $240/hr
+                    <br>• Target rate: $150/hr
+                    <br>• <strong>Status: VERY PROFITABLE ✓ Beat target by 60%!</strong>
+                    <br><br><strong>Example 3 - RETAINER GOLDMINE:</strong>
+                    <br>• Retainer: $4,000/mo
+                    <br>• Hours: 12 hours/mo
+                    <br>• Effective rate: $333/hr
+                    <br>• Target rate: $150/hr
+                    <br>• <strong>Status: EXCELLENT ✓ This is why retainers rock!</strong>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Pro Tip:</strong> Track profitability for EVERY project and retainer. If you consistently fall below your target rate, you have 3 options: (1) Raise prices, (2) Work faster, or (3) Stop taking unprofitable work. There's no option 4!
+                </div>
+            </div>
+
+            <!-- TIPS SECTION -->
+            <div id="tips" class="section">
+                <div class="card">
+                    <h2><span class="icon">💡</span> Expert Pricing Tips</h2>
+                    
+                    <h3>1. Discovery is Everything</h3>
+                    <p>Spend 2-3 hours understanding their business before pricing. Ask about their goals, pain points, current costs, and growth plans. The better you understand value, the better you can price.</p>
+
+                    <h3>2. Package Your Services</h3>
+                    <p>Create clear tiers (Good, Better, Best). Clients are more likely to choose the middle option, and you'll sell more premium packages than you think.</p>
+
+                    <h3>3. Charge for Consultation</h3>
+                    <p>Your discovery call is valuable. Charge $200-500 for deep-dive audits, then credit it toward the project if they proceed.</p>
+
+                    <h3>4. Anchor High, Negotiate Down</h3>
+                    <p>Start with your ideal price. It's easier to offer a discount than to raise prices mid-conversation.</p>
+
+                    <h3>5. Payment Terms Matter</h3>
+                    <p>For projects: 50% upfront, 25% at milestone, 25% at completion. For retainers: Always charge at the beginning of the month.</p>
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">🚫</span> Common Pricing Mistakes</h2>
+                    <ul>
+                        <li><strong>Hourly pricing:</strong> Limits your income and penalizes efficiency</li>
+                        <li><strong>Undervaluing expertise:</strong> You're selling knowledge, not just time</li>
+                        <li><strong>No contracts:</strong> Always use written agreements with scope</li>
+                        <li><strong>Scope creep:</strong> Define what's included and charge for extras</li>
+                        <li><strong>Competing on price:</strong> Race to the bottom helps nobody</li>
+                        <li><strong>Not raising prices:</strong> Review rates quarterly as you gain expertise</li>
+                    </ul>
+                </div>
+
+                <div class="highlight">
+                    Remember: If nobody says "no" to your prices, you're charging too little! 💪
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">📈</span> Scaling Your n8n Business</h2>
+                    
+                    <h3>Year 1: Build Foundation</h3>
+                    <p>Take on diverse projects, build portfolio, charge $75-125/hr equivalent. Goal: 5-10 happy clients.</p>
+
+                    <h3>Year 2: Specialize & Systematize</h3>
+                    <p>Pick a niche (e-commerce, SaaS, etc.), create templates, raise rates 40-50%. Convert 3-5 clients to retainers. Target: $150-200/hr equivalent.</p>
+
+                    <h3>Year 3: Premium Positioning</h3>
+                    <p>Charge premium prices ($200-350/hr equivalent), focus on high-value clients, build a team or white-label partnerships. Aim for $15K+ MRR from retainers.</p>
+                </div>
+
+                <div class="workflow-example">
+                    <strong>🎯 Success Metric:</strong> Track your effective hourly rate. If a $7,500 project takes you 30 hours, that's $250/hour. If a $15,000 project takes you 40 hours, that's $375/hour. Always aim to increase this metric as you gain experience and efficiency. By year 3, target $300+/hour effective rate.
+                </div>
+
+                <div class="card">
+                    <h2><span class="icon">🤝</span> Closing the Deal</h2>
+                    <ul>
+                        <li>Present pricing confidently (never apologize for your rates)</li>
+                        <li>Offer payment plans for larger projects</li>
+                        <li>Create urgency with limited availability</li>
+                        <li>Use proposals that highlight ROI, not features</li>
+                        <li>Follow up within 48 hours if they don't decide immediately</li>
+                        <li>Ask for referrals from happy clients</li>
+                    </ul>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Final Tip:</strong> The best time to discuss a retainer is when delivering a successful project. They already see the value, and you've proven you can deliver!
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p><strong>n8n Value Pricing Guide 2026</strong></p>
+            <p>Built for automation professionals who deserve to be paid well 💜</p>
+            <p style="margin-top: 8px; font-size: 0.75rem;">Remember: You're not selling workflows, you're selling transformation.</p>
+        </footer>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            document.querySelectorAll('.section').forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('nav button').forEach(button => {
+                button.classList.remove('active');
+            });
+            
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+            
+            // Add active class to clicked button
+            event.target.classList.add('active');
+        }
+
+        function calculatePrice() {
+            const hoursSpent = parseFloat(document.getElementById('hoursSpent').value) || 0;
+            const hourlyCost = parseFloat(document.getElementById('hourlyCost').value) || 0;
+            const timeReduction = parseFloat(document.getElementById('timeReduction').value) || 0;
+            const errorCost = parseFloat(document.getElementById('errorCost').value) || 0;
+            const errorReduction = parseFloat(document.getElementById('errorReduction').value) || 0;
+            const revenueImpact = parseFloat(document.getElementById('revenueImpact').value) || 0;
+            const opportunityCost = parseFloat(document.getElementById('opportunityCost').value);
+            const scalabilityValue = parseFloat(document.getElementById('scalabilityValue').value);
+            const captureRate = parseFloat(document.getElementById('captureRate').value) / 100;
+            const timeframe = document.getElementById('timeframe').value;
+
+            // Calculate time savings
+            const hoursSaved = hoursSpent * (timeReduction / 100);
+            const timeSavingsMonthly = hoursSaved * hourlyCost;
+            
+            // Apply opportunity cost multiplier to time savings
+            const adjustedTimeSavings = timeSavingsMonthly * opportunityCost;
+
+            // Calculate error reduction savings
+            const errorSavingsMonthly = errorCost * (errorReduction / 100);
+
+            // Calculate scalability value (additional capacity without hiring)
+            let scalabilitySavingsMonthly = 0;
+            if (scalabilityValue > 1) {
+                // If they can handle 2x volume, that's like avoiding hiring another person
+                const additionalCapacityValue = timeSavingsMonthly * (scalabilityValue - 1);
+                scalabilitySavingsMonthly = additionalCapacityValue * 0.5; // Conservative estimate
+            }
+
+            // Total monthly value
+            const totalMonthlyValue = adjustedTimeSavings + errorSavingsMonthly + revenueImpact + scalabilitySavingsMonthly;
+
+            // Calculate pricing based on timeframe
+            let periodMultiplier = 1;
+            let displayValue = totalMonthlyValue;
+            let priceLabel = "Monthly Retainer Value";
+            let periodSuffix = "/mo";
+            
+            if (timeframe === 'annual') {
+                periodMultiplier = 12;
+                displayValue = totalMonthlyValue * 12;
+                priceLabel = "Annual Contract Value";
+                periodSuffix = "/year";
+            }
+
+            // Your price (percentage of value delivered)
+            const price = totalMonthlyValue * captureRate * periodMultiplier;
+
+            // Setup fee (typically 2.5-3.5x monthly retainer for initial build)
+            const setupPrice = (totalMonthlyValue * captureRate) * 3;
+
+            // ROI calculation
+            const clientInvestment = (totalMonthlyValue * captureRate) + (setupPrice / 12); // Amortize setup over year
+            const clientBenefit = totalMonthlyValue;
+            const roiMonths = setupPrice / (clientBenefit - (totalMonthlyValue * captureRate));
+            
+            // Display results
+            document.getElementById('monthlyPrice').textContent = '$' + Math.round(price).toLocaleString();
+            document.getElementById('priceLabel').textContent = priceLabel;
+            document.getElementById('clientBenefit').textContent = '$' + Math.round(displayValue).toLocaleString();
+            document.getElementById('benefitPeriod').textContent = periodSuffix;
+            
+            // Breakdown
+            document.getElementById('timeSavings').textContent = '$' + Math.round(adjustedTimeSavings * periodMultiplier).toLocaleString();
+            document.getElementById('errorSavings').textContent = '$' + Math.round(errorSavingsMonthly * periodMultiplier).toLocaleString();
+            document.getElementById('revenueBenefit').textContent = '$' + Math.round(revenueImpact * periodMultiplier).toLocaleString();
+            document.getElementById('scalabilityBenefit').textContent = '$' + Math.round(scalabilitySavingsMonthly * periodMultiplier).toLocaleString();
+            
+            document.getElementById('setupPrice').textContent = '$' + Math.round(setupPrice).toLocaleString();
+            document.getElementById('roiTimeline').textContent = roiMonths > 0 && roiMonths < 100 ? 
+                Math.ceil(roiMonths) + ' months to break even' : 
+                'Immediate positive ROI';
+
+            // Pitch helper
+            const roiPercentage = Math.round(((clientBenefit - (totalMonthlyValue * captureRate)) / (totalMonthlyValue * captureRate)) * 100);
+            document.getElementById('pitchSavings').textContent = '$' + Math.round(displayValue).toLocaleString();
+            document.getElementById('pitchPeriod').textContent = periodSuffix;
+            document.getElementById('pitchCost').textContent = '$' + Math.round(price).toLocaleString();
+            document.getElementById('pitchPeriod2').textContent = periodSuffix;
+            document.getElementById('pitchROI').textContent = Math.max(roiPercentage, 0).toLocaleString();
+            
+            // 3-Year ROI Projection
+            const monthlyRetainer = totalMonthlyValue * captureRate;
+            
+            // Year 1: Setup + 12 months retainer
+            const year1Investment = setupPrice + (monthlyRetainer * 12);
+            const year1Value = totalMonthlyValue * 12;
+            const year1Net = year1Value - year1Investment;
+            const year1ROI = Math.round((year1Net / year1Investment) * 100);
+            
+            // Year 2: Just retainer, value increases 15% (optimization/expansion)
+            const year2Investment = monthlyRetainer * 12;
+            const year2Value = (totalMonthlyValue * 12) * 1.15;
+            const year2Net = year2Value - year2Investment;
+            const year2ROI = Math.round((year2Net / year2Investment) * 100);
+            
+            // Year 3: Just retainer, value increases 30% total
+            const year3Investment = monthlyRetainer * 12;
+            const year3Value = (totalMonthlyValue * 12) * 1.30;
+            const year3Net = year3Value - year3Investment;
+            const year3ROI = Math.round((year3Net / year3Investment) * 100);
+            
+            // Totals
+            const total3YearInvestment = year1Investment + year2Investment + year3Investment;
+            const total3YearValue = year1Value + year2Value + year3Value;
+            const total3YearNet = total3YearValue - total3YearInvestment;
+            const avg3YearROI = Math.round((total3YearNet / total3YearInvestment) * 100);
+            
+            // Display 3-year projections
+            document.getElementById('year1Investment').textContent = '$' + Math.round(year1Investment).toLocaleString();
+            document.getElementById('year1Value').textContent = '$' + Math.round(year1Value).toLocaleString();
+            document.getElementById('year1Net').textContent = '$' + Math.round(year1Net).toLocaleString();
+            document.getElementById('year1ROI').textContent = year1ROI.toLocaleString();
+            
+            document.getElementById('year2Investment').textContent = '$' + Math.round(year2Investment).toLocaleString();
+            document.getElementById('year2Value').textContent = '$' + Math.round(year2Value).toLocaleString();
+            document.getElementById('year2Net').textContent = '$' + Math.round(year2Net).toLocaleString();
+            document.getElementById('year2ROI').textContent = year2ROI.toLocaleString();
+            
+            document.getElementById('year3Investment').textContent = '$' + Math.round(year3Investment).toLocaleString();
+            document.getElementById('year3Value').textContent = '$' + Math.round(year3Value).toLocaleString();
+            document.getElementById('year3Net').textContent = '$' + Math.round(year3Net).toLocaleString();
+            document.getElementById('year3ROI').textContent = year3ROI.toLocaleString();
+            
+            document.getElementById('total3YearInvestment').textContent = '$' + Math.round(total3YearInvestment).toLocaleString();
+            document.getElementById('total3YearValue').textContent = '$' + Math.round(total3YearValue).toLocaleString();
+            document.getElementById('total3YearNet').textContent = '$' + Math.round(total3YearNet).toLocaleString();
+            document.getElementById('avg3YearROI').textContent = avg3YearROI.toLocaleString();
+            
+            document.getElementById('calcResult').classList.add('show');
+            document.getElementById('roiProjection').classList.add('show');
+        }
+
+        function calculateHourlyRate() {
+            const desiredSalary = parseFloat(document.getElementById('desiredSalary').value) || 0;
+            const taxRate = parseFloat(document.getElementById('taxRate').value) / 100 || 0;
+            const businessExpenses = parseFloat(document.getElementById('businessExpenses').value) || 0;
+            const billableWeeks = parseFloat(document.getElementById('billableWeeks').value) || 46;
+            const billableHoursPerWeek = parseFloat(document.getElementById('billableHours').value) || 25;
+            const profitMargin = parseFloat(document.getElementById('profitMargin').value) / 100 || 0;
+
+            // Calculate total billable hours per year
+            const totalBillableHours = billableWeeks * billableHoursPerWeek;
+
+            // Calculate gross revenue needed before taxes
+            const grossRevBeforeTax = desiredSalary / (1 - taxRate);
+            
+            // Add business expenses
+            const revWithExpenses = grossRevBeforeTax + businessExpenses;
+            
+            // Add profit margin
+            const totalRevenueNeeded = revWithExpenses / (1 - profitMargin);
+
+            // Calculate minimum hourly rate
+            const minHourlyRate = totalRevenueNeeded / totalBillableHours;
+
+            // Calculate breakdown
+            const taxAmount = grossRevBeforeTax - desiredSalary;
+            const profitAmount = totalRevenueNeeded - revWithExpenses;
+
+            // Display results
+            document.getElementById('minHourlyRate').textContent = '$' + Math.round(minHourlyRate);
+            document.getElementById('salaryBreakdown').textContent = '$' + Math.round(desiredSalary).toLocaleString();
+            document.getElementById('taxBreakdown').textContent = '$' + Math.round(taxAmount).toLocaleString();
+            document.getElementById('expensesBreakdown').textContent = '$' + Math.round(businessExpenses).toLocaleString();
+            document.getElementById('profitBreakdown').textContent = '$' + Math.round(profitAmount).toLocaleString();
+            document.getElementById('totalRevNeeded').textContent = '$' + Math.round(totalRevenueNeeded).toLocaleString();
+            
+            document.getElementById('billableWeeksDisplay').textContent = billableWeeks;
+            document.getElementById('billableHoursDisplay').textContent = billableHoursPerWeek;
+            document.getElementById('totalBillableHours').textContent = Math.round(totalBillableHours).toLocaleString();
+
+            // Reality check
+            const checkRevenue = minHourlyRate * totalBillableHours;
+            const checkTakeHome = checkRevenue - taxAmount - businessExpenses - profitAmount;
+            document.getElementById('checkRate').textContent = '$' + Math.round(minHourlyRate);
+            document.getElementById('checkHours').textContent = Math.round(totalBillableHours).toLocaleString();
+            document.getElementById('checkRevenue').textContent = '$' + Math.round(checkRevenue).toLocaleString();
+            document.getElementById('checkTakeHome').textContent = '$' + Math.round(checkTakeHome).toLocaleString();
+
+            document.getElementById('hourlyResult').classList.add('show');
+        }
+
+        function calculateProjectTime() {
+            const numWorkflows = parseFloat(document.getElementById('numWorkflows').value) || 0;
+            const workflowComplexity = parseFloat(document.getElementById('workflowComplexity').value);
+            const numIntegrations = parseFloat(document.getElementById('numIntegrations').value) || 0;
+            const customCode = parseFloat(document.getElementById('customCode').value) || 0;
+            const errorHandling = parseFloat(document.getElementById('errorHandling').value) || 0;
+            const documentation = parseFloat(document.getElementById('documentation').value) || 0;
+            const clientExperience = parseFloat(document.getElementById('clientExperience').value);
+            const revisions = parseFloat(document.getElementById('revisions').value);
+
+            // Core calculations
+            const coreHours = numWorkflows * workflowComplexity;
+            const integrationHours = numIntegrations * 2; // 2 hours per integration
+            const codeHours = customCode;
+            const errorHours = errorHandling;
+            const docHours = documentation;
+
+            // Calculate subtotal before multipliers
+            const subtotal = coreHours + integrationHours + codeHours + errorHours + docHours;
+
+            // Testing & QA (15% of development time)
+            const testingHours = subtotal * 0.15;
+
+            // Client meetings (10% of total time)
+            const meetingHours = (subtotal + testingHours) * 0.10;
+
+            // Apply client experience multiplier
+            const withClientMultiplier = (subtotal + testingHours + meetingHours) * clientExperience;
+
+            // Calculate revision buffer based on selection
+            const revisionHours = withClientMultiplier * (revisions - 1);
+
+            // Total hours
+            const totalHours = withClientMultiplier + revisionHours;
+
+            // Timeline estimates
+            const fullTimeWeeks = Math.ceil(totalHours / 40);
+            const partTimeWeeks = Math.ceil(totalHours / 20);
+            const sideProjectWeeks = Math.ceil(totalHours / 10);
+
+            // Display results
+            document.getElementById('totalProjectHours').textContent = Math.round(totalHours);
+            document.getElementById('coreHours').textContent = Math.round(coreHours);
+            document.getElementById('integrationHours').textContent = Math.round(integrationHours);
+            document.getElementById('codeHours').textContent = Math.round(codeHours);
+            document.getElementById('errorHours').textContent = Math.round(errorHours);
+            document.getElementById('docHours').textContent = Math.round(docHours);
+            document.getElementById('testingHours').textContent = Math.round(testingHours);
+            document.getElementById('meetingHours').textContent = Math.round(meetingHours);
+            document.getElementById('revisionHours').textContent = Math.round(revisionHours);
+
+            document.getElementById('fullTimeWeeks').textContent = fullTimeWeeks;
+            document.getElementById('partTimeWeeks').textContent = partTimeWeeks;
+            document.getElementById('sideProjectWeeks').textContent = sideProjectWeeks;
+
+            // Pricing recommendations
+            const totalHoursRounded = Math.round(totalHours);
+            document.getElementById('timeEstHours').textContent = totalHoursRounded;
+            document.getElementById('pricing100').textContent = '$' + (totalHoursRounded * 100).toLocaleString();
+            document.getElementById('pricing150').textContent = '$' + (totalHoursRounded * 150).toLocaleString();
+            document.getElementById('pricing200').textContent = '$' + (totalHoursRounded * 200).toLocaleString();
+
+            document.getElementById('timeResult').classList.add('show');
+        }
+
+        function updatePaymentLabels() {
+            // This function can be used to update labels dynamically if needed
+        }
+
+        function calculatePaymentTerms() {
+            const projectPrice = parseFloat(document.getElementById('projectPrice').value) || 0;
+            const paymentStructure = document.getElementById('paymentStructure').value;
+            const projectDuration = parseFloat(document.getElementById('projectDuration').value) || 6;
+            const paymentTermsDays = parseFloat(document.getElementById('paymentTermsDays').value) || 7;
+
+            // Parse payment structure
+            const splits = paymentStructure.split('-').map(s => parseFloat(s) / 100);
+            
+            // Calculate payment amounts
+            const payments = splits.map(split => projectPrice * split);
+
+            // Calculate milestone timing
+            const milestoneWeeks = [];
+            if (splits.length === 2) {
+                milestoneWeeks.push(0, projectDuration);
+            } else if (splits.length === 3) {
+                milestoneWeeks.push(0, Math.round(projectDuration / 2), projectDuration);
+            } else if (splits.length === 4) {
+                milestoneWeeks.push(0, Math.round(projectDuration / 3), Math.round(projectDuration * 2 / 3), projectDuration);
+            }
+
+            // Generate milestone HTML
+            let milestonesHTML = '';
+            payments.forEach((amount, index) => {
+                const week = milestoneWeeks[index];
+                const paymentWeek = week + Math.ceil(paymentTermsDays / 7);
+                const milestoneLabel = index === 0 ? 'Deposit (Start)' : 
+                                      index === payments.length - 1 ? 'Final (Completion)' : 
+                                      `Milestone ${index} (Week ${week})`;
+                
+                milestonesHTML += `
+                    <div style="background: rgba(255,255,255,0.15); padding: 12px; border-radius: 6px; margin-bottom: 10px;">
+                        <div style="font-size: 1rem; font-weight: 600; margin-bottom: 4px;">
+                            ${milestoneLabel}
+                        </div>
+                        <div style="font-size: 0.9rem;">
+                            Amount: <strong>$${Math.round(amount).toLocaleString()}</strong> (${splits[index] * 100}%)
+                            <br>Invoice: Week ${week}
+                            <br>Expected Payment: Week ${paymentWeek}
+                        </div>
+                    </div>
+                `;
+            });
+
+            document.getElementById('paymentMilestones').innerHTML = milestonesHTML;
+
+            // Summary
+            document.getElementById('paymentTotal').textContent = '$' + Math.round(projectPrice).toLocaleString();
+            document.getElementById('firstPayment').textContent = '$' + Math.round(payments[0]).toLocaleString();
+            document.getElementById('finalPaymentDate').textContent = 'Week ' + projectDuration;
+            document.getElementById('actualCashDate').textContent = 'Week ' + (projectDuration + Math.ceil(paymentTermsDays / 7));
+
+            // Invoice schedule
+            let invoiceHTML = '';
+            payments.forEach((amount, index) => {
+                const week = milestoneWeeks[index];
+                invoiceHTML += `<div style="font-size: 0.85rem; margin: 4px 0;">Week ${week}: Invoice #${index + 1} for $${Math.round(amount).toLocaleString()}</div>`;
+            });
+            document.getElementById('invoiceSchedule').innerHTML = invoiceHTML;
+
+            document.getElementById('paymentResult').classList.add('show');
+        }
+
+        function calculateRevenuePlan() {
+            const monthlyGoal = parseFloat(document.getElementById('monthlyGoal').value) || 0;
+            const currentMRR = parseFloat(document.getElementById('currentMRR').value) || 0;
+            
+            // Projects
+            const starterProjects = parseFloat(document.getElementById('starterProjects').value) || 0;
+            const starterPrice = parseFloat(document.getElementById('starterPrice').value) || 0;
+            const growthProjects = parseFloat(document.getElementById('growthProjects').value) || 0;
+            const growthPrice = parseFloat(document.getElementById('growthPrice').value) || 0;
+            const enterpriseProjects = parseFloat(document.getElementById('enterpriseProjects').value) || 0;
+            const enterprisePrice = parseFloat(document.getElementById('enterprisePrice').value) || 0;
+            
+            // Retainers
+            const basicRetainers = parseFloat(document.getElementById('basicRetainers').value) || 0;
+            const basicRetainerPrice = parseFloat(document.getElementById('basicRetainerPrice').value) || 0;
+            const standardRetainers = parseFloat(document.getElementById('standardRetainers').value) || 0;
+            const standardRetainerPrice = parseFloat(document.getElementById('standardRetainerPrice').value) || 0;
+            const premiumRetainers = parseFloat(document.getElementById('premiumRetainers').value) || 0;
+            const premiumRetainerPrice = parseFloat(document.getElementById('premiumRetainerPrice').value) || 0;
+
+            // Calculate revenues
+            const starterRevenue = starterProjects * starterPrice;
+            const growthRevenue = growthProjects * growthPrice;
+            const enterpriseRevenue = enterpriseProjects * enterprisePrice;
+            const totalProjectRevenue = starterRevenue + growthRevenue + enterpriseRevenue;
+
+            const basicRevenue = basicRetainers * basicRetainerPrice;
+            const standardRevenue = standardRetainers * standardRetainerPrice;
+            const premiumRevenue = premiumRetainers * premiumRetainerPrice;
+            const newMRR = basicRevenue + standardRevenue + premiumRevenue;
+            const totalMRR = currentMRR + newMRR;
+
+            const totalRevenue = totalProjectRevenue + totalMRR;
+
+            // Display results
+            document.getElementById('totalMonthlyRevenue').textContent = '$' + Math.round(totalRevenue).toLocaleString();
+            document.getElementById('goalStatus').textContent = 'vs. $' + monthlyGoal.toLocaleString() + ' goal';
+
+            // Breakdown
+            document.getElementById('starterRevenue').textContent = '$' + Math.round(starterRevenue).toLocaleString();
+            document.getElementById('starterCount').textContent = starterProjects;
+            document.getElementById('starterAvg').textContent = '$' + starterPrice.toLocaleString();
+            
+            document.getElementById('growthRevenue').textContent = '$' + Math.round(growthRevenue).toLocaleString();
+            document.getElementById('growthCount').textContent = growthProjects;
+            document.getElementById('growthAvg').textContent = '$' + growthPrice.toLocaleString();
+            
+            document.getElementById('enterpriseRevenue').textContent = '$' + Math.round(enterpriseRevenue).toLocaleString();
+            document.getElementById('enterpriseCount').textContent = enterpriseProjects;
+            document.getElementById('enterpriseAvg').textContent = '$' + enterprisePrice.toLocaleString();
+            
+            document.getElementById('totalProjectRevenue').textContent = '$' + Math.round(totalProjectRevenue).toLocaleString();
+            
+            document.getElementById('existingMRR').textContent = '$' + Math.round(currentMRR).toLocaleString();
+            
+            document.getElementById('basicRevenue').textContent = '$' + Math.round(basicRevenue).toLocaleString();
+            document.getElementById('basicCount').textContent = basicRetainers;
+            document.getElementById('basicAvg').textContent = '$' + basicRetainerPrice.toLocaleString();
+            
+            document.getElementById('standardRevenue').textContent = '$' + Math.round(standardRevenue).toLocaleString();
+            document.getElementById('standardCount').textContent = standardRetainers;
+            document.getElementById('standardAvg').textContent = '$' + standardRetainerPrice.toLocaleString();
+            
+            document.getElementById('premiumRevenue').textContent = '$' + Math.round(premiumRevenue).toLocaleString();
+            document.getElementById('premiumCount').textContent = premiumRetainers;
+            document.getElementById('premiumAvg').textContent = '$' + premiumRetainerPrice.toLocaleString();
+            
+            document.getElementById('newMRR').textContent = '$' + Math.round(newMRR).toLocaleString();
+            document.getElementById('totalMRR').textContent = '$' + Math.round(totalMRR).toLocaleString();
+
+            // Business health metrics
+            const mrrPercentage = totalRevenue > 0 ? Math.round((totalMRR / totalRevenue) * 100) : 0;
+            const projectPercentage = totalRevenue > 0 ? Math.round((totalProjectRevenue / totalRevenue) * 100) : 0;
+            
+            document.getElementById('mrrPercentage').textContent = mrrPercentage;
+            
+            let mrrHealth = '';
+            if (mrrPercentage < 30) mrrHealth = '⚠️ Too project-dependent';
+            else if (mrrPercentage < 50) mrrHealth = '✓ Good balance';
+            else if (mrrPercentage < 70) mrrHealth = '✓ Great stability';
+            else mrrHealth = '⚡ Very stable';
+            document.getElementById('mrrHealth').textContent = mrrHealth;
+            
+            document.getElementById('revenueMix').textContent = projectPercentage + '% Projects / ' + mrrPercentage + '% Recurring';
+            
+            const totalClients = starterProjects + growthProjects + enterpriseProjects + basicRetainers + standardRetainers + premiumRetainers;
+            document.getElementById('totalClients').textContent = totalClients;
+            document.getElementById('avgRevenuePerClient').textContent = totalClients > 0 ? '$' + Math.round(totalRevenue / totalClients).toLocaleString() : '$0';
+
+            // Goal gap analysis
+            const gap = monthlyGoal - totalRevenue;
+            if (gap > 0) {
+                document.getElementById('goalGap').style.display = 'block';
+                document.getElementById('goalMet').style.display = 'none';
+                document.getElementById('gapAmount').textContent = '$' + Math.round(gap).toLocaleString();
+                
+                let suggestions = '<strong>To close the gap, you could:</strong><br>';
+                const startersNeeded = Math.ceil(gap / starterPrice);
+                const growthNeeded = Math.ceil(gap / growthPrice);
+                const basicNeeded = Math.ceil(gap / basicRetainerPrice);
+                
+                suggestions += `• Add ${startersNeeded} Starter project(s) @ $${starterPrice.toLocaleString()}<br>`;
+                suggestions += `• Add ${growthNeeded} Growth project(s) @ $${growthPrice.toLocaleString()}<br>`;
+                suggestions += `• Add ${basicNeeded} Basic retainer(s) @ $${basicRetainerPrice.toLocaleString()}/mo`;
+                
+                document.getElementById('gapSuggestions').innerHTML = suggestions;
+            } else {
+                document.getElementById('goalGap').style.display = 'none';
+                document.getElementById('goalMet').style.display = 'block';
+                document.getElementById('excessAmount').textContent = '$' + Math.round(Math.abs(gap)).toLocaleString();
+            }
+
+            document.getElementById('revenueResult').classList.add('show');
+        }
+
+        function toggleProfitInputs() {
+            const profitType = document.getElementById('profitType').value;
+            
+            document.getElementById('projectInputs').style.display = profitType === 'project' ? 'block' : 'none';
+            document.getElementById('retainerInputs').style.display = profitType === 'retainer' ? 'block' : 'none';
+            document.getElementById('overallInputs').style.display = profitType === 'overall' ? 'block' : 'none';
+        }
+
+        function calculateProfitability() {
+            const profitType = document.getElementById('profitType').value;
+            const targetRate = parseFloat(document.getElementById('targetRate').value) || 150;
+            
+            let revenue = 0;
+            let hours = 0;
+            let expenses = 0;
+
+            if (profitType === 'project') {
+                revenue = parseFloat(document.getElementById('projectRevenue').value) || 0;
+                hours = parseFloat(document.getElementById('projectHours').value) || 0;
+            } else if (profitType === 'retainer') {
+                revenue = parseFloat(document.getElementById('retainerFee').value) || 0;
+                hours = parseFloat(document.getElementById('retainerHours').value) || 0;
+            } else {
+                revenue = parseFloat(document.getElementById('overallRevenue').value) || 0;
+                hours = parseFloat(document.getElementById('overallHours').value) || 0;
+                expenses = parseFloat(document.getElementById('overallExpenses').value) || 0;
+            }
+
+            // Calculate metrics
+            const netIncome = revenue - expenses;
+            const effectiveRate = hours > 0 ? netIncome / hours : 0;
+            const profitMargin = revenue > 0 ? ((netIncome / revenue) * 100) : 0;
+            const rateVsTarget = targetRate > 0 ? ((effectiveRate / targetRate) * 100) : 0;
+            const annualProjection = netIncome * 12;
+
+            // Display results
+            document.getElementById('effectiveRate').textContent = '$' + Math.round(effectiveRate) + '/hr';
+            document.getElementById('profitRevenue').textContent = '$' + Math.round(revenue).toLocaleString();
+            document.getElementById('profitHours').textContent = hours;
+            document.getElementById('profitExpenses').textContent = '$' + Math.round(expenses).toLocaleString();
+            document.getElementById('profitNet').textContent = '$' + Math.round(netIncome).toLocaleString();
+            document.getElementById('profitEffectiveRate').textContent = '$' + Math.round(effectiveRate);
+            document.getElementById('profitTargetRate').textContent = '$' + Math.round(targetRate);
+            document.getElementById('profitMarginPercent').textContent = Math.round(profitMargin);
+            document.getElementById('rateVsTarget').textContent = Math.round(rateVsTarget);
+            document.getElementById('annualProjection').textContent = '$' + Math.round(annualProjection).toLocaleString();
+
+            // Status assessment
+            let statusHTML = '';
+            let statusColor = '';
+            
+            if (effectiveRate < 75) {
+                statusColor = 'background: #dc2626;';
+                statusHTML = '<strong>🚨 CRITICAL - LOSING MONEY!</strong><br>Your effective rate is dangerously low. You\'re working for less than entry-level wages!';
+            } else if (effectiveRate < targetRate * 0.75) {
+                statusColor = 'background: #ea580c;';
+                statusHTML = '<strong>⚠️ UNPROFITABLE</strong><br>You\'re earning significantly below your target rate. This isn\'t sustainable.';
+            } else if (effectiveRate < targetRate) {
+                statusColor = 'background: #f59e0b;';
+                statusHTML = '<strong>⚠️ BELOW TARGET</strong><br>You\'re making money but not hitting your target. Time to optimize or raise prices.';
+            } else if (effectiveRate < targetRate * 1.3) {
+                statusColor = 'background: #10b981;';
+                statusHTML = '<strong>✓ PROFITABLE</strong><br>You\'re meeting your target rate. Good job! Keep this up.';
+            } else {
+                statusColor = 'background: #059669;';
+                statusHTML = '<strong>🎉 HIGHLY PROFITABLE!</strong><br>You\'re crushing your target rate. This is what success looks like!';
+            }
+            
+            document.getElementById('profitStatus').style = statusColor;
+            document.getElementById('profitStatus').innerHTML = statusHTML;
+
+            // Recommendations
+            let recommendations = '<strong>💡 Recommendations:</strong><br>';
+            
+            if (effectiveRate < targetRate) {
+                const priceIncrease = Math.round((targetRate * hours) - revenue);
+                const hoursDecrease = Math.round(hours - (revenue / targetRate));
+                
+                recommendations += `<br>To hit your target rate of $${targetRate}/hr:`;
+                recommendations += `<br>• Option 1: Charge $${priceIncrease.toLocaleString()} more (raise price to $${(revenue + priceIncrease).toLocaleString()})`;
+                recommendations += `<br>• Option 2: Complete the work in ${hours - hoursDecrease} hours instead of ${hours}`;
+                recommendations += `<br>• Option 3: Combination of both`;
+            } else {
+                recommendations += `<br>✓ You're exceeding your target! Consider:`;
+                recommendations += `<br>• Raising your target rate to $${Math.round(effectiveRate)}`;
+                recommendations += `<br>• Taking on more work at this rate`;
+                recommendations += `<br>• Using this as a case study for pricing`;
+            }
+            
+            document.getElementById('profitRecommendations').innerHTML = recommendations;
+
+            document.getElementById('profitabilityResult').classList.add('show');
+        }
+    </script>
+</body>
+</html>
